@@ -215,7 +215,7 @@ export const experience: Job[] = [
         period: "Jul 2024 to Aug 2025",
         lines: [
           "**Recreated production SaaS apps**, including Salesforce, another CRM, and healthcare and travel booking apps, as offline React clones with no outside dependencies, so agent runs are reproducible.",
-          "**Designed multi step agent tasks graded on the final state of the app** rather than the answer text.",
+          "**Designed sample multi step agent tasks, graded on the final state of the app** rather than the answer text, to test each environment and show the task team and the AI how the tools work.",
           "**Built prompt generation for each task type** and multi agent workflows that check tasks and submissions before a human reviewer sees them.",
         ],
       },
@@ -267,6 +267,6 @@ export const experience: Job[] = [
         ],
       },
     ],
-    stack: ["Ruby on Rails", "React", "Node.js", "Next.js", "PostgreSQL", "Redis", "Tailwind", "GraphQL", "Shopify", "Stripe", "GitLab CI/CD", "Docker", "Heroku", "WebRTC", "FFmpeg"],
+    stack: ["Ruby on Rails", "Sidekiq", "RSpec", "React", "Node.js", "Next.js", "PostgreSQL", "ClickHouse", "Redis", "Tailwind", "GraphQL", "Shopify", "Stripe", "GitLab CI/CD", "Docker", "Heroku", "WebRTC", "FFmpeg"],
   },
 ];
