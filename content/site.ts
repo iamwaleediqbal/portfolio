@@ -31,7 +31,7 @@ export const profile = {
    * click your own LinkedIn link, and the page around it looks perfect.
    */
   linkedin: "https://www.linkedin.com/in/waleed-iqbal-208a97a3",
-  headline: "I build agent systems that survive contact with real users, and the tooling that proves whether they do.",
+  headline: "Senior AI Engineer. At Turing I build the environments and the evaluation platform AI agents are tested on, and I have shipped full stack products in Python, Rails and Next.js since 2021.",
   intro: [
     "I have been shipping production software since 2021, in Ruby on Rails, React, Node, Python and Next.js, across commerce, publishing and fintech products. For the last three years I have worked on AI agents full time.",
     "Today I am one of the core engineers on an agent evaluation platform used daily by about 500 people across engineering, review and delivery teams. On its busiest days it runs more than 2,000 evaluations across 10 to 15 simulated web apps, plus full Ubuntu and Windows desktops for OSWorld, on FastAPI, Celery, Redis, PostgreSQL and Next.js across GCP and AWS.",
@@ -255,6 +255,10 @@ export const experience: Job[] = [
           "**Rebuilt delivery on GitLab CI/CD with Dockerised builds to Heroku**, so a non technical client running a network of German institutes could review every branch and ship it with one click.",
           "**Gave every institute its own subdomain on a shared Rails and React codebase**, rebuilt the interface on Tailwind and integrated the institutes' administration APIs.",
           "**Built a Shopify app with Stripe billing and idempotent webhooks**, so retries never charge a customer twice.",
+          "**Rebuilt the upsell app's discounts on Shopify's GraphQL Admin API**: one discount service that applies several automatic discounts together, free shipping goals and post purchase offers, and removes them when an upsell is unpublished or archived.",
+          "**Made the upsell app fast again at about 250 merchants** by working through every Bugsnag error and cutting database calls, including bulk upserts for synced orders, and fixed its ClickHouse recommendation tables so a refresh truncates and refills them instead of dropping them.",
+          "**Upgraded the upsell app to Rails 7** and translated its merchant interface so each shop sees it in its own language.",
+          "**Was the main developer on a multi tenant Rails SaaS that writes personalized sales emails with OpenAI**: users upload lead lists or pick Shopify stores, map the fields and choose a tone, and background jobs draft a subject and email for every lead, with campaigns, history, click tracking and Stripe billing.",
         ],
       },
       {
@@ -267,6 +271,6 @@ export const experience: Job[] = [
         ],
       },
     ],
-    stack: ["Ruby on Rails", "Sidekiq", "RSpec", "React", "Node.js", "Next.js", "PostgreSQL", "ClickHouse", "Redis", "Tailwind", "GraphQL", "Shopify", "Stripe", "GitLab CI/CD", "Docker", "Heroku", "WebRTC", "FFmpeg"],
+    stack: ["Ruby on Rails", "Sidekiq", "RSpec", "OpenAI", "Hotwire", "React", "Node.js", "Next.js", "PostgreSQL", "ClickHouse", "Redis", "Tailwind", "GraphQL", "Shopify", "Stripe", "GitLab CI/CD", "Docker", "Heroku", "WebRTC", "FFmpeg"],
   },
 ];

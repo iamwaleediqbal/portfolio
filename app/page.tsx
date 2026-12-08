@@ -60,8 +60,9 @@ export default async function Home() {
               </span>
             </h1>
             <p className="mt-6 max-w-[54ch] text-[17px] leading-relaxed text-muted-foreground motion-safe:animate-rise [animation-delay:280ms]">
-              Five years shipping production software, three of them on AI agents full time. Python, FastAPI and
-              TypeScript, from the evaluation platform under the model to the product people actually use.
+              Five years shipping production software, three of them on AI agents full time. At Turing I build the
+              environments and the evaluation platform AI agents are tested on. Alongside it I take on contract builds:
+              backends, AI agents and evals in Python, Rails and TypeScript.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-2.5">
