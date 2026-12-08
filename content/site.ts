@@ -245,6 +245,7 @@ export const experience: Job[] = [
         lines: [
           "**Led architecture, delivery planning and releases for three concurrent client products** with a team of three engineers, reporting production risk directly to clients.",
           "**Took an upsell app rebuilt from a five year old codebase through Shopify App Store review**, with theme app extensions, order history based recommendations and a GraphQL rewrite for Shopify's API transition.",
+          "**Planned and led my team's work on a rewards platform a client had bought from another team**, taking over its Node, TypeScript and Sequelize API, React dashboards, Chargebee billing and store scripts for Shopify, BigCommerce and WooCommerce.",
         ],
       },
       {
